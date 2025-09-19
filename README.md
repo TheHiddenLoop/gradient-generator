@@ -29,8 +29,8 @@ A premium, responsive gradient generator built with React and Tailwind CSS. Crea
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/opulenx-gradient-generator.git
-   cd opulenx-gradient-generator
+   git clone https://github.com/TheHiddenLoop/gradient-generator
+   cd gradient-generator
    ```
 
 2. **Install dependencies**
